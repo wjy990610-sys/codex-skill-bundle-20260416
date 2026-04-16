@@ -1,0 +1,4 @@
+interface:
+  display_name: "Latest-Verified Coding"
+  short_description: "Coding workflow with local inspection and fresh-source checks"
+  default_prompt: "Use the latest-verified coding workflow: inspect local context first, verify unstable external information from primary sources before editing, make the smallest safe code change, and validate before finishing."

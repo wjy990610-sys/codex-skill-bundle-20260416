@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Mem Codex"
+  short_description: "Persistent project memory for Codex"
+  default_prompt: "Use local memory tools to save and retrieve project context across sessions."

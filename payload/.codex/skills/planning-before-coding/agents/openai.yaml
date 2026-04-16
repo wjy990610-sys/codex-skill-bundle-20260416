@@ -1,0 +1,4 @@
+interface:
+  display_name: "Planning Before Coding"
+  short_description: "Require a short grounded plan before non-trivial code edits"
+  default_prompt: "Before non-trivial coding work, inspect the relevant local files and state a short implementation plan covering touched files, execution order, and validation, then proceed to coding."
